@@ -1,23 +1,31 @@
-import logo from './logo.svg';
+import React from "react"
+import Header from "./components/Header";
+import BlackGrailCards from "./components/BlackGrailCards";
+import NewAntiochCards from "./components/NewAntiochCards";
+import TrenchPilgrimsCards from "./components/TrenchPilgrimsCards";
+import IronSultanateCards from "./components/IronSultanateCards";
+import HereticLegionCards from "./components/HereticLegionCards";
+import TheCourtCards from "./components/TheCourtCards";
+import ResourcesDownload from "./components/ResourcesDownload";
+
+
 import './App.css';
 
 function App() {
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <Header />
+      
+      <div className="factionsCardsContainer">
+      <NewAntiochCards />
+      <TrenchPilgrimsCards/>
+      <IronSultanateCards/>
+      <HereticLegionCards/>
+      <BlackGrailCards />
+      <TheCourtCards/>
+
+      <ResourcesDownload/>
+      </div>
     </div>
   );
 }
