@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/TrenchCrusade_Compendium/static/css/main.ac6ffb6f.css",
+    "main.js": "/TrenchCrusade_Compendium/static/js/main.b543d7b3.js",
+    "static/media/TC-cardsBackDrop.png": "/TrenchCrusade_Compendium/static/media/TC-cardsBackDrop.f8eed8455577a063fd83.png",
+    "static/media/TC_DigitalRulebook.jpg": "/TrenchCrusade_Compendium/static/media/TC_DigitalRulebook.ca4f2b820e2c9a30a2b5.jpg",
+    "static/media/warbands.jpg": "/TrenchCrusade_Compendium/static/media/warbands.64c0a79b275ae0855500.jpg",
+    "index.html": "/TrenchCrusade_Compendium/index.html",
+    "main.ac6ffb6f.css.map": "/TrenchCrusade_Compendium/static/css/main.ac6ffb6f.css.map",
+    "main.b543d7b3.js.map": "/TrenchCrusade_Compendium/static/js/main.b543d7b3.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ac6ffb6f.css",
+    "static/js/main.b543d7b3.js"
+  ]
+}
