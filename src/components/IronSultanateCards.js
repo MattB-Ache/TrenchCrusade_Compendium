@@ -3,6 +3,7 @@ import IronSultanateFaction from "../components/IronSultanateFaction"; // info g
 import IronSultanateUnits from "../components/IronSultanate"; // lista unità con id, name, stats ecc.
 import '../App.css';
 import IronSultanateFactionCard from "../components/IronSultanateFactionCard";
+import IronSultanateLogo from '../assets/Iron_Sultanate_Logo.png';
 
 const IronSultanateCards = () => {
   const [open, setOpen] = useState(false);
@@ -11,7 +12,7 @@ const IronSultanateCards = () => {
   return (
     <div className="cards-container">
       <div className="headingContainer">
-        <img src="/Iron_Sultanate_Logo.png" alt="Iron Sultanate logo" className="factionLogo" />
+        <img src={IronSultanateLogo} alt="Iron Sultanate logo" className="factionLogo" />
         <h1
           onClick={() => setOpen(!open)}
           className={`dropdown-title ${open ? 'open' : ''}`}

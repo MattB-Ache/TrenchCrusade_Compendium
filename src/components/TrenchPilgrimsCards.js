@@ -3,6 +3,7 @@ import TrenchPilgrimsFaction from "../components/TrenchPilgrimsFaction"; // path
 import TrenchPilgrims from "../components/TrenchPilgrims"; // lista unità con id, name, stats ecc.
 import '../App.css';
 import TrenchPilgrimsFactionCard from "../components/TrenchPilgrimsFactionCard";
+import TrenchPilgrimsLogo from '../assets/Trench_Pilgrims_Logo.png';
 
 const TrenchPilgrimsCards = () => {
   const [open, setOpen] = useState(false);
@@ -11,7 +12,7 @@ const TrenchPilgrimsCards = () => {
   return (
     <div className="cards-container">
       <div className="headingContainer">
-        <img src="/Trench_Pilgrims_Logo.png" alt="Trench Pilgrims logo" className="factionLogo" />
+        <img src={TrenchPilgrimsLogo} alt="Trench Pilgrims logo" className="factionLogo" />
         <h1
           onClick={() => setOpen(!open)}
           className={`dropdown-title ${open ? 'open' : ''}`}

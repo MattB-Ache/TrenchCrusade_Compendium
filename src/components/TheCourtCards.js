@@ -3,6 +3,7 @@ import TheCourtFaction from "../components/TheCourtFaction"; // path corretto
 import TheCourt from "./TheCourt"; // lista unità con id, name, stats ecc.
 import '../App.css';
 import TheCourtFactionCard from "../components/TheCourtFactionCard";
+import TheCourtLogo from '../assets/TheCourtLogo.png';
 
 const TheCourtCards = () => {
   const [open, setOpen] = useState(false);
@@ -11,7 +12,7 @@ const TheCourtCards = () => {
   return (
     <div className="cards-container">
       <div className="headingContainer">
-        <img src="/TheCourtLogo.png" alt="The Court logo" className="factionLogo" />
+        <img src={TheCourtLogo} alt="The Court logo" className="factionLogo" />
         <h1
           onClick={() => setOpen(!open)}
           className={`dropdown-title ${open ? 'open' : ''}`}

@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import BlackGrail from "./BlackGrail";
 import '../App.css';
 import BlackGrailFactionCard from "./BlackGrailFactionCard";
-
+import Logo from '../assets/Black_Grail_Logo.png';
 
 
 const BlackGrailCards = () => {
@@ -12,7 +12,7 @@ const [open, setOpen] = useState(false);
 return (
 <div className="cards-container">
 <div className="headingContainer">
-<img src="/Black_Grail_Logo.png" alt="bg logo" className="factionLogo" />
+<img src={Logo} alt="bg logo" className="factionLogo" />
 <h1
 onClick={() => setOpen(!open)}
 className={`dropdown-title ${open ? 'open' : ''}`}

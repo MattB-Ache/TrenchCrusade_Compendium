@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import NewAntioch from "./NewAntioch";
 import '../App.css';
 import NewAntiochFactionCard from "./NewAntiochFactionCard";
-
+import NewAntiochLogo from '../assets/NewAntiochLogo.png';
 
 const NewAntiochCards = () => {
 const [open, setOpen] = useState(false);
@@ -11,7 +11,7 @@ const [open, setOpen] = useState(false);
 return (
 <div className="cards-container">
 <div className="headingContainer">
-<img src="/NewAntiochLogo.png" alt="bg logo" className="factionLogo" />
+<img src={NewAntiochLogo} alt="bg logo" className="factionLogo" />
 <h1
 onClick={() => setOpen(!open)}
 className={`dropdown-title ${open ? 'open' : ''}`}

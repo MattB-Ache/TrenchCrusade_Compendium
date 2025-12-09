@@ -2,6 +2,7 @@ import React, { useState } from "react";
 import HereticLegion from "../components/HereticLegion";
 import '../App.css';
 import HereticLegionFactionCard from "./HereticLegionFactionCard";
+import HereticLogo from '../assets/HereticLegionLogo.png';
 
 const HereticLegionCards = () => {
   const [open, setOpen] = useState(false);
@@ -11,7 +12,7 @@ const HereticLegionCards = () => {
       {/* Header Fazione */}
       <div className="headingContainer">
         <img
-          src="/HereticLegionLogo.png"
+          src={HereticLogo}
           alt="Heretic Legions Logo"
           className="factionLogo"
         />
